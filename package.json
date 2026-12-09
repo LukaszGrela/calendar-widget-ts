@@ -1,7 +1,7 @@
 {
   "name": "calendar-widget-hookrouter",
   "private": true,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "type": "module",
   "description": "React date picker and clock widgets (calendar with range selection, time dial)",
   "repository": "https://github.com/LukaszGrela/calendar-widget-ts",
@@ -40,8 +40,7 @@
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.19",
-    "immer": "^11.2.10",
-    "react-router-dom": "^7.18.2"
+    "immer": "^11.2.10"
   },
   "peerDependencies": {
     "react": ">=19.0.0 <20.0.0",
@@ -69,6 +68,7 @@
     "prettier": "^3.8.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
     "react-transition-group": "^4.4.5",
     "sass": "^1.99.0",
     "typescript": "~5.9.3",
